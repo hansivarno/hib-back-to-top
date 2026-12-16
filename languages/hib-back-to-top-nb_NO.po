@@ -1,0 +1,305 @@
+# Norwegian Bokmål (Norway) translations for HIB Back to Top.
+# Copyright (C) 2026 Hans Ivar Bendiksen
+# This file is distributed under the same license as the HIB Back to Top
+# project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: HIB Back to Top 1.0.1\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-12-15 00:00+0000\n"
+"PO-Revision-Date: 2026-12-15 00:00+0000\n"
+"Last-Translator: Hans Ivar Bendiksen\n"
+"Language: nb_NO\n"
+"Language-Team: Bokmål\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.10.3\n"
+
+#: panel.php:59
+msgid "Access denied."
+msgstr "Ingen tilgang."
+
+#: product.php:53
+msgid "Add a shadow"
+msgstr "Vis skygge"
+
+#: hib-back-to-top.php:203
+msgid "Adjust the block in the settings sidebar."
+msgstr "Tilpass blokken i sidepanelet for innstillinger."
+
+#: product.php:36
+msgid "Arrow"
+msgstr "Pil"
+
+#: product.php:39
+msgid "Arrow to line"
+msgstr "Pil mot linje"
+
+#: product.php:170
+msgid "Back to top"
+msgstr "Til toppen"
+
+#: product.php:47
+msgid "Background"
+msgstr "Bakgrunn"
+
+#: product.php:52
+msgid "Border color"
+msgstr "Kantfarge"
+
+#: product.php:51
+msgid "Border width (px)"
+msgstr "Kantbredde (px)"
+
+#: product.php:75
+msgid "Bottom margin (px)"
+msgstr "Bunnmarg (px)"
+
+#: product.php:19
+msgid "Button style"
+msgstr "Knappestil"
+
+#: product.php:38
+msgid "Chevron"
+msgstr "Vinkel"
+
+#: hib-back-to-top.php:202 panel.php:153
+msgid "Choose image"
+msgstr "Velg bilde"
+
+#: product.php:30
+msgid "Classic"
+msgstr "Klassisk"
+
+#: panel.php:198
+msgid "Dark mode"
+msgstr "Mørk modus"
+
+#: product.php:28
+msgid "Design"
+msgstr "Utforming"
+
+#: product.php:21
+msgid "Desktop and tablet"
+msgstr "Datamaskin og nettbrett"
+
+#: product.php:54
+msgid "Distance unit"
+msgstr "Avstandsenhet"
+
+#: product.php:39
+msgid "Double chevron"
+msgstr "Dobbel vinkel"
+
+#: panel.php:211
+msgid "Erase settings when this plugin is deleted"
+msgstr "Fjern innstillingene når utvidelsen slettes"
+
+#: product.php:68
+msgid "Exclude post and page IDs"
+msgstr "Ekskluder innlegg og sider med disse ID-ene"
+
+#: product.php:57
+msgid "For percent, choose 0–100. The bottom of the page is 100%."
+msgstr "Velg 0–100 for prosent. Nederst på siden er 100 %."
+
+#: product.php:64
+msgid "Hide after inactivity (seconds)"
+msgstr "Skjul etter inaktivitet (sekunder)"
+
+#: product.php:49
+msgid "Hover background"
+msgstr "Bakgrunn ved peker"
+
+#: product.php:50
+msgid "Hover icon and text"
+msgstr "Ikon og tekst ved peker"
+
+#: product.php:48
+msgid "Icon and text"
+msgstr "Ikon og tekst"
+
+#: product.php:23
+msgid "Left"
+msgstr "Venstre"
+
+#: panel.php:218
+msgid "Live preview"
+msgstr "Forhåndsvisning"
+
+#: product.php:38
+msgid "Long arrow"
+msgstr "Lang pil"
+
+#: product.php:30
+msgid "Minimal"
+msgstr "Minimalistisk"
+
+#: product.php:22
+msgid "Mobile"
+msgstr "Mobil"
+
+#: product.php:67
+msgid "Only show on post and page IDs"
+msgstr "Vis bare på innlegg og sider med disse ID-ene"
+
+#: product.php:46
+msgid "Optional button text"
+msgstr "Valgfri knappetekst"
+
+#: panel.php:190
+msgid "Original settings restored."
+msgstr "Standardinnstillingene er gjenopprettet."
+
+#: product.php:31
+msgid "Outline"
+msgstr "Omriss"
+
+#: product.php:54
+msgid "Percent"
+msgstr "Prosent"
+
+#: product.php:80
+msgid "Phone bottom margin (px)"
+msgstr "Bunnmarg på telefoner (px)"
+
+#: product.php:79
+msgid "Phone side margin (px)"
+msgstr "Sidemarg på telefoner (px)"
+
+#: product.php:78
+msgid "Phone size (px)"
+msgstr "Størrelse på telefoner (px)"
+
+#: product.php:54
+msgid "Pixels"
+msgstr "Piksler"
+
+#: panel.php:208
+msgid "Plugin preferences"
+msgstr "Valg for utvidelsen"
+
+#: panel.php:39
+msgid "Preview unavailable. Check your values and try again."
+msgstr "Forhåndsvisning er utilgjengelig. Sjekk verdiene og prøv igjen."
+
+#: product.php:32
+msgid "Progress Ring"
+msgstr "Fremdriftsring"
+
+#: product.php:70
+msgid "Progress color"
+msgstr "Fremdriftsfarge"
+
+#: hib-back-to-top.php:202
+msgid "Remove"
+msgstr "Fjern"
+
+#: panel.php:225
+msgid "Restore defaults"
+msgstr "Gjenopprett standardvalg"
+
+#: panel.php:40
+msgid "Restore the original settings?"
+msgstr "Gjenopprette de opprinnelige innstillingene?"
+
+#: product.php:31
+msgid "Retro"
+msgstr "Retro"
+
+#: product.php:23
+msgid "Right"
+msgstr "Høyre"
+
+#: product.php:71
+msgid "Ring width (px)"
+msgstr "Ringbredde (px)"
+
+#: product.php:44
+msgid "Round"
+msgstr "Rund"
+
+#: product.php:44
+msgid "Rounded"
+msgstr "Avrundet"
+
+#: panel.php:224
+msgid "Save changes"
+msgstr "Lagre endringer"
+
+#: product.php:60
+msgid "Scroll duration (ms)"
+msgstr "Rulletid (ms)"
+
+#: product.php:20
+msgid "Scroll progress"
+msgstr "Rullefremdrift"
+
+#: product.php:65
+msgid "Set to 0 to keep the button visible while scrolled down."
+msgstr "Velg 0 for å beholde knappen synlig til du ruller opp igjen."
+
+#: panel.php:179
+msgid "Settings"
+msgstr "Innstillinger"
+
+#: panel.php:190
+msgid "Settings saved."
+msgstr "Innstillingene er lagret."
+
+#: product.php:43
+msgid "Shape"
+msgstr "Form"
+
+#: product.php:69
+msgid "Show a ring around the arrow"
+msgstr "Vis en ring rundt pilen"
+
+#: product.php:56
+msgid "Show after scrolling"
+msgstr "Vis etter rulling"
+
+#: product.php:76
+msgid "Show on phones"
+msgstr "Vis på telefoner"
+
+#: product.php:72
+msgid "Side"
+msgstr "Side"
+
+#: product.php:74
+msgid "Side margin (px)"
+msgstr "Sidemarg (px)"
+
+#: product.php:77
+msgid "Side on phones"
+msgstr "Side på telefoner"
+
+#: product.php:73
+msgid "Size (px)"
+msgstr "Størrelse (px)"
+
+#: product.php:32
+msgid "Soft Shadow"
+msgstr "Myk skygge"
+
+#: product.php:44
+msgid "Square"
+msgstr "Firkantet"
+
+#: product.php:61
+msgid "Use 0 for an instant jump. Reduced motion always skips the animation."
+msgstr "Velg 0 for å hoppe direkte. Redusert bevegelse slår av animasjonen."
+
+#: panel.php:196
+msgid "User guide"
+msgstr "Brukerveiledning"
+
+#: product.php:18
+msgid "When to show the button"
+msgstr "Når knappen vises"
+

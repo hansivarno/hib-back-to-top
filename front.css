@@ -1,0 +1,72 @@
+button.hibbt {
+	--hibbt-diameter: var(--hibbt-size);
+	--hibbt-gap: min(var(--hibbt-offset), 30vw);
+	--hibbt-base: calc(var(--hibbt-bottom) + env(safe-area-inset-bottom) + var(--hibe-announcement-bottom, 0px));
+	box-sizing: border-box;
+	display: inline-flex;
+	align-items: center;
+	position: fixed;
+	z-index: 9990;
+	bottom: calc(var(--hibbt-base) + var(--hibbt-lift, 0px));
+	left: auto;
+	right: max(env(safe-area-inset-right), var(--hibbt-gap));
+	max-width: calc(100vw - 2 * var(--hibbt-gap));
+	padding: 0;
+	margin: 0;
+	font: 600 1rem/1.2 system-ui, sans-serif;
+	text-transform: none;
+	background: var(--hibbt-background);
+	color: var(--hibbt-color);
+	border: var(--hibbt-border) solid var(--hibbt-border_color);
+	border-radius: 0;
+	box-shadow: none;
+	cursor: pointer;
+	visibility: hidden;
+	opacity: 0;
+}
+.hibbt.hibbt-round { border-radius: 999px }
+.hibbt.hibbt-rounded { border-radius: calc(var(--hibbt-diameter) * .28) }
+.hibbt.hibbt-shadow { box-shadow: 0 .45rem 1.4rem #1b384548, 0 2px 6px #1b384536 }
+.hibbt.hibbt-preview { position: relative; inset: auto; max-width: 100%; margin: 12px; z-index: auto; --hibbt-value: 68% }
+.hibbt:is(.hibbt-shown,.hibbt-preview) { visibility: visible; opacity: 1 }
+body:has([data-hibe-contact][aria-expanded="true"]) button.hibbt:not(.hibbt-preview) { visibility: hidden; opacity: 0 }
+.hibbt .hibbt-arrow {
+	position: relative;
+	flex: none;
+	width: calc(var(--hibbt-diameter) - 2 * var(--hibbt-border));
+	aspect-ratio: 1;
+	display: grid;
+	place-items: center;
+}
+.hibbt .hibbt-text { overflow-wrap: anywhere; padding: .5em 1em .5em 0; text-align: start }
+.hibbt .hibbt-arrow svg { width: 49%; height: auto }
+.hibbt .hibbt-ring {
+	position: absolute;
+	inset: 2px;
+	border-radius: 50%;
+	background: conic-gradient(var(--hibbt-ring_color) var(--hibbt-value, 0%), transparent 0);
+	mask-image: radial-gradient(closest-side, transparent calc(100% - var(--hibbt-thickness) - .5px), black calc(100% - var(--hibbt-thickness)));
+}
+.hibbt:is(:hover, :focus-visible) { background: var(--hibbt-hover_background); color: var(--hibbt-hover_color) }
+.hibbt:focus-visible { outline: 3px solid #16685f; outline-offset: 3px; box-shadow: 0 0 0 3px white }
+@media (min-width: 641px) {
+	.hibbt[data-side="left"]:not(.hibbt-preview) { left: max(env(safe-area-inset-left), var(--hibbt-gap)); right: auto }
+}
+@media (max-width: 640px) {
+	button.hibbt {
+		--hibbt-diameter: var(--hibbt-mobile_size);
+		--hibbt-gap: min(var(--hibbt-mobile_offset), 30vw);
+		--hibbt-base: calc(var(--hibbt-mobile_bottom) + env(safe-area-inset-bottom) + var(--hibe-announcement-bottom, 0px));
+	}
+	.hibbt[data-mobile="left"]:not(.hibbt-preview) { left: max(env(safe-area-inset-left), var(--hibbt-gap)); right: auto }
+	.hibbt[data-mobile="hide"]:not(.hibbt-preview) { display: none }
+}
+@media (prefers-reduced-motion: no-preference) {
+	button.hibbt { transition: visibility .18s, opacity .18s ease, color .18s, background-color .18s }
+	.hibbt .hibbt-arrow svg { transition: translate .18s ease }
+	.hibbt:is(:hover, :focus-visible) svg { translate: 0 -2px }
+}
+@media (forced-colors: active) {
+	.hibbt .hibbt-ring { forced-color-adjust: none; --hibbt-ring_color: ButtonText !important }
+}
+@media print { button.hibbt { display: none } }
