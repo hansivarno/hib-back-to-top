@@ -7,7 +7,7 @@ button.hibbt {
 	align-items: center;
 	position: fixed;
 	z-index: 9990;
-	bottom: calc(var(--hibbt-base) + var(--hibbt-lift, 0px));
+	bottom: var(--hibbt-base);
 	left: auto;
 	right: max(env(safe-area-inset-right), var(--hibbt-gap));
 	max-width: calc(100vw - 2 * var(--hibbt-gap));

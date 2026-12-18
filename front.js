@@ -12,24 +12,14 @@
 			return;
 		}
 		const ring = button.querySelector('.hibbt-ring');
-		const contact = document.querySelector('[data-hibe-contact]');
 		const {threshold, unit, idle, duration} = button.dataset;
 		let queued = false;
-		let hiding, motion, lift = 0;
-		function place() {
-			if (!contact) return;
-			const rect = button.getBoundingClientRect();
-			const other = contact.getBoundingClientRect();
-			const overlaps = other.width && rect.right > other.left - 10 && rect.left < other.right + 10;
-			lift = overlaps ? Math.max(0, Math.ceil(rect.bottom + lift - other.top + 12)) : 0;
-			button.style.setProperty('--hibbt-lift', lift + 'px');
+		let hiding, motion;
+		if ('ResizeObserver' in window) {
+			const resize = new ResizeObserver(queue);
+			resize.observe(document.body);
+			resize.observe(button);
 		}
-		const resize = new ResizeObserver(() => { place(); queue(); });
-		resize.observe(document.body);
-		resize.observe(button);
-		if (contact) resize.observe(contact);
-		window.addEventListener('resize', place);
-		document.addEventListener('hibe:bar', place);
 
 		function focusStart() {
 			const first = document.querySelector('main h1, h1, main') || document.body;

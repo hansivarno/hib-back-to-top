@@ -6,7 +6,7 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: HIB Back to Top 1.0.2\n"
+"Project-Id-Version: HIB Back to Top 1.0.3\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
 "POT-Creation-Date: 2026-12-15 00:00+0000\n"
 "PO-Revision-Date: 2026-12-15 00:00+0000\n"
@@ -39,7 +39,7 @@ msgstr "Pil"
 msgid "Arrow to line"
 msgstr "Pil mot linje"
 
-#: product.php:170
+#: product.php:181
 msgid "Back to top"
 msgstr "Til toppen"
 

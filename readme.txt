@@ -4,7 +4,7 @@ Tags: back to top, scroll to top, scroll button, progress ring
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 1.0.2
+Stable tag: 1.0.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -29,7 +29,7 @@ A reader reaches the end of a long guide and wants the menu again. Give them a b
 
 Activate the plugin and open a long page. The default arrow appears after 320 pixels. In HIB Tools, choose Progress Ring to show the distance traveled, or set a short label such as Top. Save and try the button with both a mouse and the Tab key.
 
-If the button stays hidden, check the page length, excluded IDs, and whether your threshold is in pixels or percent. Try 10 percent on a short page. When Floating Contact is on the same side, the arrow moves above it and hides while its menu is open.
+If the button stays hidden, check the page length, excluded IDs, and whether your threshold is in pixels or percent. Try 10 percent on a short page. The arrow makes room for Floating Contact, the Web Wizard chat button and the Frontlight lock. The arrow hides while the contact menu is open.
 
 [Read the HIB Back to Top guide](https://www.hansivar.no/hib-back-to-top.html#how)
 
@@ -72,6 +72,13 @@ Deactivation keeps your settings. To remove them on deletion, select Erase setti
 
 == Changelog ==
 
+= 1.0.3 =
+
+* Keep Back to Top clear of other floating buttons as the screen, button sizes or visible controls change.
+* Respect separate mobile and desktop positions and release unused space when a neighboring widget is hidden.
+* Allow space for the Footer Manager mobile dock, FrontPage navigation arrows and Header Master search controls.
+* Use WordPress.org updates and keep the settings page focused on this plugin.
+
 = 1.0.2 =
 
 * Add optional, private website sharing for site administrators. Sharing is off by default.
@@ -92,7 +99,7 @@ Deactivation keeps your settings. To remove them on deletion, select Erase setti
 
 == Upgrade Notice ==
 
-= 1.0.2 =
+= 1.0.3 =
 
 This edition uses WordPress.org updates. Existing settings and content are preserved when you replace the previous HIB edition in place.
 
