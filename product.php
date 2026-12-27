@@ -5,7 +5,7 @@
  * @package HIB_Essentials
  */
 
-namespace HIB\Essentials\HibBackToTop;
+namespace HansIvar\Essentials\HibBackToTop;
 
 defined( 'ABSPATH' ) || exit;
 

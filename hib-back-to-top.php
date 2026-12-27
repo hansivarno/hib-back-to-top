@@ -3,7 +3,7 @@
  * Plugin Name: HIB Back to Top
  * Plugin URI: https://www.hansivar.no/hib-back-to-top.html
  * Description: Add a back to top button to long pages. Choose an arrow, a scroll threshold, and an optional progress ring.
- * Version: 1.0.3
+ * Version: 1.0.4
  * Author: Hans Ivar Bendiksen
  * Author URI: https://www.hansivar.no/
  * License: GPL-2.0-or-later
@@ -16,13 +16,13 @@
  * @package HIB_Essentials
  */
 
-namespace HIB\Essentials\HibBackToTop;
+namespace HansIvar\Essentials\HibBackToTop;
 
 defined( 'ABSPATH' ) || exit;
 
 const SLUG        = 'hib-back-to-top';
 const TITLE       = 'HIB Back to Top';
-const VERSION     = '1.0.3';
+const VERSION     = '1.0.4';
 const DIR         = __DIR__ . '/';
 const OPTION      = 'hib_back_to_top_options';
 const BLOCK       = '';

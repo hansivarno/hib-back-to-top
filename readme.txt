@@ -4,7 +4,7 @@ Tags: back to top, scroll to top, scroll button, progress ring
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 1.0.3
+Stable tag: 1.0.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -72,12 +72,19 @@ Deactivation keeps your settings. To remove them on deletion, select Erase setti
 
 == Changelog ==
 
+= 1.0.4 =
+
+* Place the HIB Tools menu lower in the WordPress dashboard and reuse an existing HIB menu when available.
+* Use a longer PHP namespace and menu identifier while preserving saved settings, blocks and shortcodes.
+* Align neighboring phone controls in a compact column without changing desktop placement.
+* Keep the accessible button name and progress ring when using the arrow alone in a phone stack.
+* Use WordPress.org updates and keep the settings page focused on this plugin.
+
 = 1.0.3 =
 
 * Keep Back to Top clear of other floating buttons as the screen, button sizes or visible controls change.
 * Respect separate mobile and desktop positions and release unused space when a neighboring widget is hidden.
 * Allow space for the Footer Manager mobile dock, FrontPage navigation arrows and Header Master search controls.
-* Use WordPress.org updates and keep the settings page focused on this plugin.
 
 = 1.0.2 =
 
@@ -99,7 +106,7 @@ Deactivation keeps your settings. To remove them on deletion, select Erase setti
 
 == Upgrade Notice ==
 
-= 1.0.3 =
+= 1.0.4 =
 
 This edition uses WordPress.org updates. Existing settings and content are preserved when you replace the previous HIB edition in place.
 
